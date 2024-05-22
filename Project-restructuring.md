@@ -1,0 +1,1 @@
+The project had initially been developed with Service-oriented approach. After being finished it had been partially restructured to follow the Clean Architecture with a couple of functionalities acting as obstacles, hence the restructuring process being incomplete and the structure remaining inconsistent. This process had been recently started over.
